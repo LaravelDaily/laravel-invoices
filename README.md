@@ -7,8 +7,32 @@
 [![Latest Unstable Version](https://poser.pugx.org/laraveldaily/laravel-invoices/v/unstable)](https://packagist.org/packages/laraveldaily/laravel-invoices)
 [![License](https://poser.pugx.org/laraveldaily/laravel-invoices/license)](https://packagist.org/packages/laraveldaily/laravel-invoices)
 
-[![version 2](https://img.shields.io/badge/v2%20maintenance-yes-green?style=flat)](https://packagist.org/packages/laraveldaily/laravel-invoices)
+[![version 2](https://img.shields.io/badge/v2%20maintenance-no-red?style=flat)](https://packagist.org/packages/laraveldaily/laravel-invoices)
 [![version 1](https://img.shields.io/badge/v1%20maintenance-no-red?style=flat)](https://packagist.org/packages/laraveldaily/laravel-invoices)
+
+> [!IMPORTANT]
+> **This package has moved to [mc0de/laravel-invoices](https://github.com/mc0de/laravel-invoices).**
+> It is now maintained there by its original author, [David Lun](https://github.com/mc0de), in agreement with LaravelDaily.
+> This repository is archived and receives no further updates.
+
+## Where to go now
+
+New releases (5.x, Laravel 13+) are published as `mc0de/laravel-invoices`:
+
+```bash
+composer require mc0de/laravel-invoices:^5.0
+```
+
+Existing installs of `laraveldaily/laravel-invoices` (1.x–4.x) keep working.
+To upgrade, see [Upgrading to 5.x](https://github.com/mc0de/laravel-invoices#upgrading-to-5x).
+
+## Thank you
+
+A big thank you to the LaravelDaily team for publishing and supporting this package all these years. It reached many more projects thanks to you.
+
+Thank you as well to everyone who reported issues, sent pull requests, translated the templates and used the package in their projects. The package continues, and you are very welcome in the new repository.
+
+---
 
 This Laravel package provides an easy to use interface to generate **Invoice PDF files** with your provided data.
 
